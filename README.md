@@ -108,6 +108,7 @@ Do not commit the venv/ directory. It contains machine-specific installed packag
 Project: Google Gemini AI Chatbot
 Interface: Streamlit
 AI Model: Gemini Pro
+
 Author
 Imad Aiman
 
